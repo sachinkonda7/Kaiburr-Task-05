@@ -1,0 +1,6 @@
+# Ignore local dataset and derived artifacts
+rows.csv
+model_results.csv
+confusion_matrix.csv
+artifacts/
+data/
