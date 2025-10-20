@@ -72,3 +72,12 @@ The goal is to classify complaint narratives into four product categories:
 - Adjust TF-IDF parameters or model hyperparameters inside `file.py` to experiment further.
 - The project currently uses Linear SVM as the baseline best model; extend the `models` dictionary to try more classifiers.
 
+## Screenshots
+![GitHub Actions build summary](screenshots/Screenshot%202025-10-20%20230656.png)
+![Workflow job detail](screenshots/Screenshot%202025-10-20%20230705.png)
+![Training metrics output](screenshots/Screenshot%202025-10-20%20235331.png)
+![Confusion matrix plot](screenshots/Screenshot%202025-10-20%20235348.png)
+![Prediction example run](screenshots/Screenshot%202025-10-20%20235353.png)
+![Model comparison table](screenshots/Screenshot%202025-10-20%20235359.png)
+![Repository structure explorer](screenshots/Screenshot%202025-10-20%20235404.png)
+
